@@ -30,6 +30,8 @@ A diferencia de otras alternativas en el mercado que obligan a contratar modelos
 
 2. **Elegir Modo de Conexión:**
    * 🏠 **Modo Offline (Red Local):** Ambos dispositivos (ordenador y teléfono/tablet) deben estar conectados a la **misma red Wi-Fi o red local**.
+    > 💡 *Nota de red:* La aplicación utiliza por defecto el **puerto 3000**. Si tienes problemas de conexión en este modo, asegúrate de que tu Firewall de Windows o antivirus permite conexiones entrantes en dicho puerto.
+     
    * 🌐 **Modo Online (Túnel Seguro):** Ambos dispositivos **requieren conexión a Internet** activa para enlazarse a través del túnel seguro de Cloudflare.
 
 3. **Conectar tu Dispositivo Móvil:**
@@ -54,6 +56,14 @@ A diferencia de otras alternativas en el mercado que obligan a contratar modelos
 ## 🤖 Reconocimientos y Desarrollo
 
 Este proyecto ha sido diseñado y desarrollado por **Drakener**, contando con la asistencia de herramientas de **Inteligencia Artificial (IA)** para la optimización de código, diseño de arquitectura y resolución de problemas técnicos durante su creación.
+
+---
+
+## 🔧 Solución de Problemas (Troubleshooting)
+
+* **No puedo conectar el móvil en Modo Offline:** 
+  1. Comprueba que ambos dispositivos están en la misma red Wi-Fi (y que el router no tiene activada la "Aislamiento de AP / Guest mode").
+  2. Revisa que el **puerto 3000** no esté bloqueado por tu Firewall de Windows o software de seguridad.
 
 ---
 
