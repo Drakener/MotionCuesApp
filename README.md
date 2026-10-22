@@ -1,9 +1,6 @@
-# MotionCuesApp
-Aplicación de escritorio en Electron con servidor HTTPS local/remoto para mitigar el mareo en movimiento (cinetosis) mediante la sincronización en tiempo real de sensores de movimiento móviles y un overlay flotante.
-
 # 🌊 MotionCuesApp (AntiMareo)
 
-> **Una solución de escritorio libre de suscripciones para mitigar el mareo en movimiento (cinetosis).**
+> **Aplicación de escritorio en Electron para mitigar el mareo en movimiento (cinetosis) mediante la sincronización en tiempo real de sensores móviles y un overlay flotante.**
 
 ---
 
@@ -17,11 +14,11 @@ A diferencia de otras alternativas en el mercado que obligan a contratar modelos
 
 ## ✨ Características Principales
 
-* 🎯 **Modo Online y Offline:** Funciona tanto en red local como mediante túneles seguros para conectar tus dispositivos móviles.
-* 📱 **Control Móvil en Tiempo Real:** Utiliza los sensores de tu smartphone/tablet como referencia de movimiento.
-* 🔒 **Privacidad y Seguridad:** Generación de códigos PIN dinámicos y conexiones cifradas (`selfsigned` / `cloudflared`).
-* 💻 **Sin Suscripciones:** Aplicación libre para uso personal y educativo.
-* 🚀 **Basado en Electron:** Interfaz fluida, ligera y multiplataforma.
+- 🎯 **Modo Online y Offline:** Funciona tanto en red local como mediante túneles seguros para conectar tus dispositivos móviles.
+- 📱 **Control Móvil en Tiempo Real:** Utiliza los sensores de tu smartphone/tablet como referencia de movimiento.
+- 🔒 **Privacidad y Seguridad:** Generación de códigos PIN dinámicos y conexiones cifradas (`selfsigned` / `cloudflared`).
+- 💻 **Sin Suscripciones:** Aplicación libre para uso personal y educativo.
+- 🚀 **Basado en Electron:** Interfaz fluida, ligera y multiplataforma.
 
 ---
 
@@ -48,13 +45,13 @@ A diferencia de otras alternativas en el mercado que obligan a contratar modelos
 
 ## ⌨️ Atajos de Teclado
 
-* **`Ctrl + Alt + Shift + Q`**: Cierre rápido y completo de la aplicación (incluso si está minimizada o ejecutándose en segundo plano).
+- **`Ctrl + Alt + Shift + Q`** *(en Windows/Linux)* / **`Cmd + Alt + Shift + Q`** *(en macOS)*: Cierre rápido y completo de la aplicación (incluso si está minimizada o ejecutándose en segundo plano). También puedes cerrarla desde la barra de tareas.
 
 ---
 
 ## 🤖 Reconocimientos y Desarrollo
 
-Este proyecto ha sido diseñado y desarrollado por **[Drakener]**, contando con la asistencia de herramientas de **Inteligencia Artificial (IA)** para la optimización de código, diseño de arquitectura y resolución de problemas técnicos durante su creación.
+Este proyecto ha sido diseñado y desarrollado por **Drakener**, contando con la asistencia de herramientas de **Inteligencia Artificial (IA)** para la optimización de código, diseño de arquitectura y resolución de problemas técnicos durante su creación.
 
 ---
 
