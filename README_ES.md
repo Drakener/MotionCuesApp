@@ -1,5 +1,7 @@
 # 🌊 MotionCuesApp (AntiMareo)
 
+> 🌐 *Leer esto en otros idiomas: [English](./README.md)*
+
 > **Aplicación de escritorio en Electron para mitigar el mareo en movimiento (cinetosis) mediante la sincronización en tiempo real de sensores móviles y un overlay flotante.**
 
 ---
