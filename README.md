@@ -25,6 +25,33 @@ A diferencia de otras alternativas en el mercado que obligan a contratar modelos
 
 ---
 
+## 🚀 Instrucciones de Uso
+
+1. **Iniciar la Aplicación:** Ejecuta **MotionCuesApp** en tu ordenador. Se abrirá la ventana principal indicando el modo de conexión y un código PIN de verificación de 6 dígitos.
+
+2. **Elegir Modo de Conexión:**
+   * 🏠 **Modo Offline (Red Local):** Ambos dispositivos (ordenador y teléfono/tablet) deben estar conectados a la **misma red Wi-Fi o red local**.
+   * 🌐 **Modo Online (Túnel Seguro):** Ambos dispositivos **requieren conexión a Internet** activa para enlazarse a través del túnel seguro de Cloudflare.
+
+3. **Conectar tu Dispositivo Móvil:**
+   * Escanea el código QR mostrado en pantalla con la cámara o navegador de tu teléfono.
+   * Introduce el PIN de 6 dígitos para verificar el acceso y establecer la vinculación.
+
+4. **Calibrar y Utilizar:**
+   * Utiliza el móvil como sensor de movimiento mientras usas el ordenador.
+   * La aplicación ajustará el indicador visual en pantalla en tiempo real para ayudar a tu cerebro a anticipar el movimiento y reducir la sensación de mareo.
+
+> ⚠️ **Importante durante el uso:**
+> Para garantizar la sincronización continua de los sensores, la página web del teléfono debe **permanecer abierta en primer plano**. Aunque se han implementado mecanismos para evitar que la pantalla se suspenda, si la pantalla del teléfono llega a apagarse o se minimiza el navegador, la transmisión de datos se detendrá temporalmente hasta abrir nuevamente la ventana del navegador.
+
+---
+
+## ⌨️ Atajos de Teclado
+
+* **`Ctrl + Alt + Shift + Q`**: Cierre rápido y completo de la aplicación (incluso si está minimizada o ejecutándose en segundo plano).
+
+---
+
 ## 🤖 Reconocimientos y Desarrollo
 
 Este proyecto ha sido diseñado y desarrollado por **[Drakener]**, contando con la asistencia de herramientas de **Inteligencia Artificial (IA)** para la optimización de código, diseño de arquitectura y resolución de problemas técnicos durante su creación.
