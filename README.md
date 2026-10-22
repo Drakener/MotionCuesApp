@@ -1,64 +1,66 @@
 # 🌊 MotionCuesApp (AntiMareo)
 
-> **Aplicación de escritorio en Electron para mitigar el mareo en movimiento (cinetosis) mediante la sincronización en tiempo real de sensores móviles y un overlay flotante.**
+> 🌐 *Read this in other languages: [Español](./README_ES.md)*
+
+> **A subscription-free desktop application built with Electron to mitigate motion sickness through real-time mobile sensor synchronization and a floating screen overlay.**
 
 ---
 
-## 📌 Sobre el Proyecto
+## 📌 About the Project
 
-**MotionCuesApp** nace de una necesidad real y cotidiana: la falta de herramientas de escritorio accesibles para combatir la cinetosis o el mareo por movimiento mientras se utiliza el ordenador.
+**MotionCuesApp** was born from a real and everyday need: the lack of accessible desktop tools to combat motion sickness while working on a computer.
 
-A diferencia de otras alternativas en el mercado que obligan a contratar modelos de suscripción mensual para funciones básicas, este repositorio fue desarrollado con una visión clara: **ofrecer una solución de escritorio transparente y sin suscripciones recurrentes para uso personal**, permitiendo que cualquier usuario disponga de una herramienta útil sin ataduras de cuotas periódicas.
-
----
-
-## ✨ Características Principales
-
-- 🎯 **Modo Online y Offline:** Funciona tanto en red local como mediante túneles seguros para conectar tus dispositivos móviles.
-- 📱 **Control Móvil en Tiempo Real:** Utiliza los sensores de tu smartphone/tablet como referencia de movimiento.
-- 🔒 **Privacidad y Seguridad:** Generación de códigos PIN dinámicos y conexiones cifradas (`selfsigned` / `cloudflared`).
-- 💻 **Sin Suscripciones:** Aplicación libre para uso personal y educativo.
-- 🚀 **Basado en Electron:** Interfaz fluida, ligera y multiplataforma.
+Unlike other alternatives on the market that enforce monthly subscription models for basic features, this repository was developed with a clear vision: **to offer a transparent, subscription-free desktop solution for personal use**, ensuring that any user can access a helpful tool without recurring fees.
 
 ---
 
-## 🚀 Instrucciones de Uso
+## ✨ Key Features
 
-1. **Iniciar la Aplicación:** Ejecuta **MotionCuesApp** en tu ordenador. Se abrirá la ventana principal indicando el modo de conexión y un código PIN de verificación de 6 dígitos.
-
-2. **Elegir Modo de Conexión:**
-   * 🏠 **Modo Offline (Red Local):** Ambos dispositivos (ordenador y teléfono/tablet) deben estar conectados a la **misma red Wi-Fi o red local**.
-   * 🌐 **Modo Online (Túnel Seguro):** Ambos dispositivos **requieren conexión a Internet** activa para enlazarse a través del túnel seguro de Cloudflare.
-
-3. **Conectar tu Dispositivo Móvil:**
-   * Escanea el código QR mostrado en pantalla con la cámara o navegador de tu teléfono.
-   * Introduce el PIN de 6 dígitos para verificar el acceso y establecer la vinculación.
-
-4. **Calibrar y Utilizar:**
-   * Utiliza el móvil como sensor de movimiento mientras usas el ordenador.
-   * La aplicación ajustará el indicador visual en pantalla en tiempo real para ayudar a tu cerebro a anticipar el movimiento y reducir la sensación de mareo.
-
-> ⚠️ **Importante durante el uso:**
-> Para garantizar la sincronización continua de los sensores, la página web del teléfono debe **permanecer abierta en primer plano**. Aunque se han implementado mecanismos para evitar que la pantalla se suspenda, si la pantalla del teléfono llega a apagarse o se minimiza el navegador, la transmisión de datos se detendrá temporalmente hasta abrir nuevamente la ventana del navegador.
+- 🎯 **Online and Offline Modes:** Works on local networks as well as through secure tunnels to connect your mobile devices.
+- 📱 **Real-Time Mobile Control:** Uses your smartphone or tablet sensors as a motion reference.
+- 🔒 **Privacy and Security:** Dynamic PIN generation and encrypted connections (`selfsigned` / `cloudflared`).
+- 💻 **No Subscriptions:** Free for personal and educational use.
+- 🚀 **Built on Electron:** Lightweight, smooth, and cross-platform interface.
 
 ---
 
-## ⌨️ Atajos de Teclado
+## 🚀 How to Use
 
-- **`Ctrl + Alt + Shift + Q`** *(en Windows/Linux)* / **`Cmd + Alt + Shift + Q`** *(en macOS)*: Cierre rápido y completo de la aplicación (incluso si está minimizada o ejecutándose en segundo plano). También puedes cerrarla desde la barra de tareas.
+1. **Launch the Application:** Run **MotionCuesApp** on your computer. The main window will open displaying the connection mode and a 6-digit verification PIN.
+
+2. **Choose Connection Mode:**
+   * 🏠 **Offline Mode (Local Network):** Both devices (computer and phone/tablet) must be connected to the **same Wi-Fi or local network**.
+   * 🌐 **Online Mode (Secure Tunnel):** Both devices **require an active Internet connection** to link via Cloudflare's secure tunnel.
+
+3. **Connect Your Mobile Device:**
+   * Scan the QR code displayed on the screen using your phone's camera or browser.
+   * Enter the 6-digit PIN to verify access and establish the pairing.
+
+4. **Calibrate and Use:**
+   * Use your phone as a motion sensor while using your computer.
+   * The app will adjust the visual screen indicator in real time to help your brain anticipate movement and reduce motion sickness.
+
+> ⚠️ **Important during use:**
+> To ensure continuous sensor synchronization, the web page on your phone must **remain open in the foreground**. Although mechanisms are in place to prevent the screen from sleeping, if the phone screen turns off or the browser is minimized, data transmission will pause until the browser window is reopened.
 
 ---
 
-## 🤖 Reconocimientos y Desarrollo
+## ⌨️ Keyboard Shortcuts
 
-Este proyecto ha sido diseñado y desarrollado por **Drakener**, contando con la asistencia de herramientas de **Inteligencia Artificial (IA)** para la optimización de código, diseño de arquitectura y resolución de problemas técnicos durante su creación.
+- **`Ctrl + Alt + Shift + Q`** *(Windows/Linux)* / **`Cmd + Alt + Shift + Q`** *(macOS)*: Quick and complete shutdown of the application (even if minimized or running in the background). You can also close it anytime from the taskbar.
 
 ---
 
-## 📄 Licencia
+## 🤖 Acknowledgments & Development
 
-Este proyecto se distribuye bajo una **Licencia Personal No Comercial**. 
+This project was designed and developed by **Drakener**, with the assistance of **Artificial Intelligence (AI)** tools for code optimization, architecture design, and technical problem-solving during its creation.
 
-Queda concedido el permiso para utilizar, estudiar y modificar este software únicamente con fines personales y educativos. **Queda estrictamente prohibida su venta, redistribución o uso con fines de lucro** sin la autorización previa y por escrito del autor.
+---
 
-Para más detalles, consulta el archivo [`LICENSE`](./LICENSE).
+## 📄 License
+
+This project is distributed under a **Personal Non-Commercial License**.
+
+Permission is granted to use, study, and modify this software solely for personal and educational purposes. **Commercial use, resale, or redistribution for profit is strictly prohibited** without prior written authorization from the author.
+
+For more details, please check the [`LICENSE`](./LICENSE) file.
