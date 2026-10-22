@@ -30,6 +30,7 @@ Unlike other alternatives on the market that enforce monthly subscription models
 
 2. **Choose Connection Mode:**
    * 🏠 **Offline Mode (Local Network):** Both devices (computer and phone/tablet) must be connected to the **same Wi-Fi or local network**.
+   > 💡 *Network note:* The application uses **port 3000** by default. If you experience connection issues in this mode, make sure your Windows Firewall or antivirus allows incoming connections on that port.
    * 🌐 **Online Mode (Secure Tunnel):** Both devices **require an active Internet connection** to link via Cloudflare's secure tunnel.
 
 3. **Connect Your Mobile Device:**
