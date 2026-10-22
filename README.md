@@ -58,6 +58,14 @@ This project was designed and developed by **Drakener**, with the assistance of 
 
 ---
 
+## 🔧 Troubleshooting
+
+* **Cannot connect the phone in Offline Mode:** 
+  1. Verify that both devices are on the exact same Wi-Fi network and AP isolation is disabled on your router.
+  2. Ensure that **port 3000** is allowed through your Windows Firewall or security software.
+
+---
+
 ## 📄 License
 
 This project is distributed under a **Personal Non-Commercial License**.
