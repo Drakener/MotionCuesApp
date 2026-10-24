@@ -51,7 +51,7 @@ jobs:
         if: matrix.os == 'ubuntu-latest'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: npx electron-builder --linux --${{ matrix.arch }} AppImage --publish onTagOrDraft
+        run: npx electron-builder --linux --${{ matrix.arch }} --publish onTagOrDraft
 
       - name: Build Mac App
         if: matrix.os == 'macos-latest'
