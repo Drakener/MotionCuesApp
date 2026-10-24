@@ -3,7 +3,7 @@ name: Build Multi-Platform MotionCuesApp
 on:
   push:
     tags:
-      - 'v*' # Se activa automáticamente cuando creas una etiqueta de versión (ej. v1.0.0)
+      - 'v*'
 
 jobs:
   release:
@@ -40,4 +40,4 @@ jobs:
       - name: Build Electron App
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: npx electron-builder --publish always
+        run: npx electron-builder --${{ matrix.arch }} -w -l -m --publish onTagOrDraft
