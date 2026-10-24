@@ -41,7 +41,7 @@
           "arch": ["x64", "arm64"]
         }
       ],
-      "artifactName": "${productName}-${version}-${arch}-${os}.${ext}",
+      "artifactName": "${productName}-${version}-${arch}-${type}.${ext}",
       "icon": "icon.ico"
     },
     "linux": {
