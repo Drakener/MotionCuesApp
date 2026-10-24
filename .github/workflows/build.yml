@@ -14,12 +14,8 @@ jobs:
         include:
           - os: windows-latest
             arch: x64
-          - os: windows-latest
-            arch: arm64
           - os: ubuntu-latest
             arch: x64
-          - os: ubuntu-latest
-            arch: arm64
           - os: macos-latest
             arch: x64
           - os: macos-latest
@@ -40,4 +36,4 @@ jobs:
       - name: Build Electron App
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: npx electron-builder --${{ matrix.arch }} -w -l -m --publish onTagOrDraft
+        run: npx electron-builder --publish onTagOrDraft
