@@ -8,17 +8,7 @@
   "main": "main.js",
   "scripts": {
     "start": "electron .",
-    "build": "electron-builder --win nsis"
-  },
-  "dependencies": {
-    "node-forge": "^1.4.0",
-    "qrcode": "^1.5.3"
-  },
-  "devDependencies": {
-    "electron": "^45.0.0",
-    "electron-builder": "^26.15.3"
-  },
-  "build": {
+    "build": {
     "appId": "com.motioncuesapp.app",
     "productName": "MotionCuesApp",
     "files": [
@@ -31,15 +21,34 @@
       "icon.ico"
     ],
     "win": {
-      "target": "nsis",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": ["x64", "arm64"]
+        },
+        {
+          "target": "portable",
+          "arch": ["x64", "arm64"]
+        }
+      ],
       "icon": "icon.ico"
     },
     "linux": {
-      "target": ["AppImage"],
+      "target": [
+        {
+          "target": "AppImage",
+          "arch": ["x64", "arm64"]
+        }
+      ],
       "icon": "icon.png"
     },
     "mac": {
-      "target": ["dmg"],
+      "target": [
+        {
+          "target": "dmg",
+          "arch": ["x64", "arm64"]
+        }
+      ],
       "icon": "icon.png"
     }
   },
