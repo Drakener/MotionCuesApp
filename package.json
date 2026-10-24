@@ -33,6 +33,12 @@
     "win": {
       "target": "nsis",
       "icon": "icon.ico"
+    },
+    "linux": {
+      "icon": "icon.png"
+    },
+    "mac": {
+      "icon": "icon.png"
     }
   },
   "allowScripts": {
