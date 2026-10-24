@@ -31,13 +31,15 @@
       "icon.ico"
     ],
     "win": {
-      "target": [
-        "nsis",
-        "portable"
-      ],
-      "arch": [
-        "x64",
-        "arm64"
+      "targets": [
+        {
+          "target": "nsis",
+          "arch": ["x64", "arm64"]
+        },
+        {
+          "target": "portable",
+          "arch": ["x64", "arm64"]
+        }
       ],
       "icon": "icon.ico"
     },
