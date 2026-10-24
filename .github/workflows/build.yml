@@ -6,7 +6,7 @@ on:
       - 'v*'
 
 jobs:
-  release:
+  build:
     name: Build for ${{ matrix.os }} (${{ matrix.arch }})
     runs-on: ${{ matrix.os }}
     strategy:
@@ -43,18 +43,12 @@ jobs:
 
       - name: Build Windows App (x64 & ARM64)
         if: matrix.os == 'windows-latest'
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: npx electron-builder --win --${{ matrix.arch }} --publish onTagOrDraft
+        run: npx electron-builder --win --${{ matrix.arch }} --dir
 
       - name: Build Linux App (x64 & ARM64)
         if: matrix.os == 'ubuntu-latest'
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: npx electron-builder --linux --${{ matrix.arch }} --publish onTagOrDraft
+        run: npx electron-builder --linux --${{ matrix.arch }} --dir
 
       - name: Build Mac App
         if: matrix.os == 'macos-latest'
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: npx electron-builder --${{ matrix.arch }} --publish onTagOrDraft
+        run: npx electron-builder --${{ matrix.arch }} --dir
