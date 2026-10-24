@@ -45,7 +45,7 @@ jobs:
         if: matrix.os == 'windows-latest'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: npx electron-builder --win --${{ matrix.arch }} nsis portable --publish onTagOrDraft
+        run: npx electron-builder --win --${{ matrix.arch }} --publish onTagOrDraft
 
       - name: Build Linux App (x64 & ARM64)
         if: matrix.os == 'ubuntu-latest'
