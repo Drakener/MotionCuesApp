@@ -35,9 +35,11 @@
       "icon": "icon.ico"
     },
     "linux": {
+      "target": ["AppImage"],
       "icon": "icon.png"
     },
     "mac": {
+      "target": ["dmg"],
       "icon": "icon.png"
     }
   },
