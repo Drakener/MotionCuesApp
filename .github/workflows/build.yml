@@ -75,7 +75,11 @@ jobs:
       - name: Create Release and Upload
         uses: softprops/action-gh-release@v2
         with:
-          files: artifacts-*/*
+          files: |
+            artifacts-*/*.exe
+            artifacts-*/*.dmg
+            artifacts-*/*.AppImage
+            artifacts-*/*.zip
           draft: true
           tag_name: ${{ github.ref_name }}
           name: Release ${{ github.ref_name }}
