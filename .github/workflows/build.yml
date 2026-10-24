@@ -14,8 +14,12 @@ jobs:
         include:
           - os: windows-latest
             arch: x64
+          - os: windows-latest
+            arch: arm64
           - os: ubuntu-latest
             arch: x64
+          - os: ubuntu-latest
+            arch: arm64
           - os: macos-latest
             arch: x64
           - os: macos-latest
@@ -33,14 +37,20 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Build Windows App (Installer & Portable)
+      - name: Build Windows App (x64 & ARM64)
         if: matrix.os == 'windows-latest'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: npx electron-builder --win nsis portable --publish onTagOrDraft
+        run: npx electron-builder --win --${{ matrix.arch }} nsis portable --publish onTagOrDraft
 
-      - name: Build Unix/Mac App
-        if: matrix.os != 'windows-latest'
+      - name: Build Linux App (x64 & ARM64)
+        if: matrix.os == 'ubuntu-latest'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: npx electron-builder --publish onTagOrDraft
+        run: npx electron-builder --linux --${{ matrix.arch }} AppImage --publish onTagOrDraft
+
+      - name: Build Mac App
+        if: matrix.os == 'macos-latest'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npx electron-builder --${{ matrix.arch }} --publish onTagOrDraft
