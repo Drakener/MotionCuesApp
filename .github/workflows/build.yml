@@ -41,17 +41,17 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Build App (No Publish)
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          if [ "${{ matrix.os }}" = "windows-latest" ]; then
-            npx electron-builder --win --${{ matrix.arch }} --publish never
-          elif [ "${{ matrix.os }}" = "ubuntu-latest" ]; then
-            npx electron-builder --linux --${{ matrix.arch }} --publish never
-          else
-            npx electron-builder --${{ matrix.arch }} --publish never
-          fi
+      - name: Build Windows App
+        if: matrix.os == 'windows-latest'
+        run: npx electron-builder --win --${{ matrix.arch }} --publish never
+
+      - name: Build Linux App
+        if: matrix.os == 'ubuntu-latest'
+        run: npx electron-builder --linux --${{ matrix.arch }} --publish never
+
+      - name: Build Mac App
+        if: matrix.os == 'macos-latest'
+        run: npx electron-builder --${{ matrix.arch }} --publish never
 
       - name: Upload Artifacts
         uses: actions/upload-artifact@v4
@@ -71,9 +71,6 @@ jobs:
     steps:
       - name: Download all workflow artifacts
         uses: actions/download-artifact@v4
-
-      - name: Display structure of downloaded files
-        run: ls -R
 
       - name: Create Release and Upload
         uses: softprops/action-gh-release@v1
