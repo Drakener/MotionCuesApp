@@ -36,4 +36,9 @@ jobs:
       - name: Build Electron App
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: npx electron-builder --publish onTagOrDraft
+        run: |
+          if ("${{ matrix.os }}" -eq "windows-latest") {
+            npx electron-builder --win nsis portable --publish onTagOrDraft
+          } else {
+            npx electron-builder --publish onTagOrDraft
+          }
