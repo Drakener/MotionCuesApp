@@ -33,7 +33,7 @@
       "icon.ico"
     ],
     "win": {
-      "target": [
+      "targets": [
         {
           "target": "nsis",
           "arch": ["x64", "arm64"]
