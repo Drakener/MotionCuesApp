@@ -70,7 +70,6 @@ Este proyecto ha sido diseñado y desarrollado por **Drakener**, contando con la
 ## 📄 Licencia
 
 Este proyecto se distribuye bajo una **Licencia Personal No Comercial**. 
+La descarga, clonación, acceso o utilización de este repositorio o de cualquiera de sus archivos implica la aceptación de los términos del archivo [`LICENSE`](./LICENSE).
 
-Queda concedido el permiso para utilizar, estudiar y modificar este software únicamente con fines personales y educativos. **Queda estrictamente prohibida su venta, redistribución o uso con fines de lucro** sin la autorización previa y por escrito del autor.
- 
-Para más detalles, consulta el archivo [`LICENSE`](./LICENSE).
+Se concede permiso para usar, estudiar y modificar este software únicamente con fines personales y educativos. **Queda estrictamente prohibido el uso comercial, la reventa o la redistribución con fines de lucro** sin la autorización previa por escrito del autor.
