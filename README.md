@@ -68,8 +68,7 @@ This project was designed and developed by **Drakener**, with the assistance of 
 
 ## 📄 License
 
-This project is distributed under a **Personal Non-Commercial License**.
+This project is distributed under a **Personal Non-Commercial License**. 
+By downloading, cloning, accessing, or using this repository or any of its files, you agree to be bound by the terms of the [`LICENSE`](./LICENSE) file.
 
 Permission is granted to use, study, and modify this software solely for personal and educational purposes. **Commercial use, resale, or redistribution for profit is strictly prohibited** without prior written authorization from the author.
-
-For more details, please check the [`LICENSE`](./LICENSE) file.
