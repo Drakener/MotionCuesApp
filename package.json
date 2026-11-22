@@ -9,8 +9,9 @@
   "scripts": {
     "start": "electron .",
     "build": "electron-builder",
-    "build:win": "electron-builder --win --x64 --arm64",
-    "build:linux": "electron-builder --linux --x64 --arm64"
+    "build:win": "electron-builder --win --publish never",
+    "build:linux": "electron-builder --linux --publish never",
+    "build:mac": "electron-builder --mac --publish never"
   },
   "dependencies": {
     "node-forge": "^1.4.0",
@@ -28,45 +29,30 @@
       "MotionCuesApp_Offline.js",
       "MotionCuesApp.js"
     ],
-    "extraResources": [
-      "cloudflared.exe",
-      "icon.ico"
-    ],
     "win": {
       "target": [
-        {
-          "target": "nsis",
-          "arch": ["x64", "arm64"]
-        },
-        {
-          "target": "portable",
-          "arch": ["x64", "arm64"]
-        }
+        { "target": "nsis", "arch": ["x64", "arm64"] },
+        { "target": "portable", "arch": ["x64", "arm64"] }
       ],
       "artifactName": "${productName}-${version}-${arch}-${os}.${ext}",
-      "icon": "icon.ico"
+      "icon": "icon.ico",
+      "extraResources": [
+        "cloudflared.exe",
+        "icon.ico"
+      ]
     },
     "linux": {
       "target": [
-        {
-          "target": "AppImage",
-          "arch": ["x64", "arm64"]
-        }
+        { "target": "AppImage", "arch": ["x64", "arm64"] }
       ],
       "icon": "icon.png"
     },
     "mac": {
       "target": [
-        {
-          "target": "dmg",
-          "arch": ["x64", "arm64"]
-        }
+        { "target": "dmg", "arch": ["x64", "arm64"] },
+        { "target": "zip", "arch": ["x64", "arm64"] }
       ],
-      "icon": "icon.png"
+      "icon": "icon.icns"
     }
-  },
-  "allowScripts": {
-    "electron@28.3.3": true,
-    "electron-winstaller@5.4.0": true
   }
 }
