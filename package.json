@@ -22,37 +22,48 @@
     "electron-builder": "^26.15.3"
   },
   "build": {
-    "appId": "com.motioncuesapp.app",
-    "productName": "MotionCuesApp",
-    "files": [
-      "main.js",
-      "MotionCuesApp_Offline.js",
-      "MotionCuesApp.js"
+  "appId": "com.motioncuesapp.app",
+  "productName": "MotionCuesApp",
+  "files": [
+    "main.js",
+    "MotionCuesApp_Offline.js",
+    "MotionCuesApp.js"
+  ],
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64", "arm64"]
+      },
+      {
+        "target": "portable",
+        "arch": ["x64", "arm64"],
+        "artifactName": "${productName}-${version}-${arch}-portable.${ext}"
+      }
     ],
-    "win": {
-      "target": [
-        { "target": "nsis", "arch": ["x64", "arm64"] },
-        { "target": "portable", "arch": ["x64", "arm64"] }
-      ],
-      "artifactName": "${productName}-${version}-${arch}-${os}.${ext}",
-      "icon": "icon.ico",
-      "extraResources": [
-        "cloudflared.exe",
-        "icon.ico"
-      ]
-    },
-    "linux": {
-      "target": [
-        { "target": "AppImage", "arch": ["x64", "arm64"] }
-      ],
-      "icon": "icon.png"
-    },
-    "mac": {
-      "target": [
-        { "target": "dmg", "arch": ["x64", "arm64"] },
-        { "target": "zip", "arch": ["x64", "arm64"] }
-      ],
-      "icon": "icon.icns"
-    }
+    "artifactName": "${productName}-${version}-${arch}.${ext}",
+    "icon": "icon.ico",
+    "extraResources": [
+      { "from": "bin/cloudflared.exe", "to": "cloudflared.exe" }
+    ]
+  },
+  "linux": {
+    "target": [
+      { "target": "AppImage", "arch": ["x64", "arm64"] }
+    ],
+    "icon": "icon.png",
+    "extraResources": [
+      { "from": "bin/cloudflared", "to": "cloudflared" }
+    ]
+  },
+  "mac": {
+    "target": [
+      { "target": "dmg", "arch": ["x64", "arm64"] },
+      { "target": "zip", "arch": ["x64", "arm64"] }
+    ],
+    "icon": "icon.png",
+    "extraResources": [
+      { "from": "bin/cloudflared", "to": "cloudflared" }
+    ]
   }
 }

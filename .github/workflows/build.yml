@@ -5,55 +5,87 @@ on:
     tags:
       - 'v*'
 
+permissions:
+  contents: write
+
 jobs:
   build:
-    name: Build for ${{ matrix.os }} (${{ matrix.arch }})
+    name: Build ${{ matrix.os }} ${{ matrix.arch }}
     runs-on: ${{ matrix.os }}
     strategy:
+      fail-fast: false
       matrix:
         include:
           - os: windows-latest
             arch: x64
+            build: npx electron-builder --win --x64 --publish never
+            cf_url: https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-windows-amd64.exe
+            cf_name: cloudflared.exe
+
           - os: windows-latest
             arch: arm64
+            build: npx electron-builder --win --arm64 --publish never
+            cf_url: https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-windows-arm64.exe
+            cf_name: cloudflared.exe
+
           - os: ubuntu-latest
             arch: x64
+            build: npx electron-builder --linux --x64 --publish never
+            cf_url: https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64
+            cf_name: cloudflared
+
           - os: ubuntu-latest
             arch: arm64
+            build: npx electron-builder --linux --arm64 --publish never
+            cf_url: https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-arm64
+            cf_name: cloudflared
+
           - os: macos-latest
             arch: x64
+            build: npx electron-builder --mac --x64 --publish never
+            cf_url: https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-darwin-amd64.tgz
+            cf_name: cloudflared
+
           - os: macos-latest
             arch: arm64
+            build: npx electron-builder --mac --arm64 --publish never
+            cf_url: https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-darwin-arm64.tgz
+            cf_name: cloudflared
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v3
-
-      - name: Set up QEMU
-        if: matrix.os == 'ubuntu-latest' && matrix.arch == 'arm64'
-        uses: docker/setup-qemu-action@v2
+        uses: actions/checkout@v4
 
       - name: Setup Node.js
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v4
         with:
           node-version: 20
+          cache: npm
 
       - name: Install dependencies
         run: npm ci
 
-      - name: Build Windows App
-        if: matrix.os == 'windows-latest'
-        run: npx electron-builder --win --${{ matrix.arch }} --publish never
+      - name: Download cloudflared
+        shell: bash
+        run: |
+          mkdir -p bin
+          URL="${{ matrix.cf_url }}"
+          if [[ "$URL" == *.tgz ]]; then
+            curl -fL -o cf.tgz "$URL"
+            tar -xzf cf.tgz -C bin
+            rm cf.tgz
+            mv bin/cloudflared "bin/${{ matrix.cf_name }}"
+          else
+            curl -fL -o "bin/${{ matrix.cf_name }}" "$URL"
+          fi
+          chmod +x "bin/${{ matrix.cf_name }}" || true
+          ls -la bin
 
-      - name: Build Linux App
-        if: matrix.os == 'ubuntu-latest'
-        run: npx electron-builder --linux --${{ matrix.arch }} --publish never
+      - name: Build app
+        shell: bash
+        run: ${{ matrix.build }}
 
-      - name: Build Mac App
-        if: matrix.os == 'macos-latest'
-        run: npx electron-builder --${{ matrix.arch }} --publish never
-
-      - name: Upload Artifacts
+      - name: Upload artifacts
         uses: actions/upload-artifact@v4
         with:
           name: artifacts-${{ matrix.os }}-${{ matrix.arch }}
@@ -62,26 +94,23 @@ jobs:
             dist/*.zip
             dist/*.AppImage
             dist/*.dmg
-            dist/*.blockmap
-            dist/*.yml
+          if-no-files-found: error
 
   release:
     needs: build
     runs-on: ubuntu-latest
     steps:
-      - name: Download all workflow artifacts
+      - name: Download all artifacts
         uses: actions/download-artifact@v4
+        with:
+          pattern: artifacts-*
+          path: release-files
+          merge-multiple: true
 
-      - name: Create Release and Upload
+      - name: Create release
         uses: softprops/action-gh-release@v2
         with:
-          files: |
-            artifacts-*/*.exe
-            artifacts-*/*.dmg
-            artifacts-*/*.AppImage
-            artifacts-*/*.zip
+          files: release-files/*
           draft: true
           tag_name: ${{ github.ref_name }}
           name: Release ${{ github.ref_name }}
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
