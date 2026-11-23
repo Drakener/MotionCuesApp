@@ -84,9 +84,10 @@ function generateToken() {
 
 const isPackaged = app.isPackaged;
 
+const cloudflaredName = process.platform === 'win32' ? 'cloudflared.exe' : 'cloudflared';
 const cloudflarePath = isPackaged
-  ? path.join(process.resourcesPath, 'cloudflared.exe')
-  : path.join(__dirname, 'cloudflared.exe');
+  ? path.join(process.resourcesPath, cloudflaredName)
+  : path.join(__dirname, cloudflaredName);
 
 const iconPath = isPackaged
   ? path.join(process.resourcesPath, 'icon.ico')
