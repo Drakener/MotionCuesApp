@@ -31,31 +31,23 @@
       "MotionCuesApp.js"
     ],
     "win": {
-      "target": [
-        {
-          "target": "nsis",
-          "arch": [
-            "x64",
-            "arm64"
-          ]
-        },
-        {
-          "target": "portable",
-          "arch": [
-            "x64",
-            "arm64"
-          ]
-        }
-      ],
-      "artifactName": "${productName}-${version}-${arch}.${ext}",
-      "icon": "icon.ico",
-      "extraResources": [
-        {
-          "from": "bin/cloudflared.exe",
-          "to": "cloudflared.exe"
-        }
-      ]
-    },
+		"target": [
+			{ "target": "nsis", "arch": ["x64", "arm64"] },
+			{ "target": "portable", "arch": ["x64", "arm64"] }
+		],
+		"icon": "ruta/a/tu/icono.ico",
+		"artifactName": "${productName}-Setup-${version}-${arch}.${ext}"
+	},
+	"nsis": {
+		"oneClick": false,
+		"perMachine": false,
+		"allowToChangeInstallationDirectory": true,
+		"createDesktopShortcut": true,
+		"createStartMenuShortcut": true
+	},
+	"portable": {
+		"artifactName": "${productName}-Portable-${version}-${arch}.${ext}"
+	},
     "linux": {
       "target": [
         {
