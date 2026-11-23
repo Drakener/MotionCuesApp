@@ -30,7 +30,7 @@ jobs:
           - os: windows-latest
             arch: x64
             build: >-
-                npx electron-builder --win --x64 --publish never
+                npx electron-builder --win nsis:x64 portable:x64 --publish never
                 -c.nsis.artifactName='MotionCuesApp-Setup-${version}-x64.${ext}'
                 -c.portable.artifactName='MotionCuesApp-Portable-${version}-x64.${ext}'
             cf_url: https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-windows-amd64.exe
@@ -39,7 +39,7 @@ jobs:
           - os: windows-latest
             arch: arm64
             build: >-
-                npx electron-builder --win --arm64 --publish never
+                npx electron-builder --win nsis:arm64 portable:arm64 --publish never
                 -c.nsis.artifactName='MotionCuesApp-Setup-${version}-arm64.${ext}'
                 -c.portable.artifactName='MotionCuesApp-Portable-${version}-arm64.${ext}'
             cf_url: https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-windows-amd64.exe
@@ -48,7 +48,7 @@ jobs:
           - os: ubuntu-latest
             arch: x64
             build: >-
-                npx electron-builder --linux --x64 --publish never
+                npx electron-builder --linux AppImage:x64 --publish never
                 -c.linux.artifactName='MotionCuesApp-${version}-x64.${ext}'
             cf_url: https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64
             cf_name: cloudflared
@@ -56,7 +56,7 @@ jobs:
           - os: ubuntu-latest
             arch: arm64
             build: >-
-                npx electron-builder --linux --arm64 --publish never
+                npx electron-builder --linux AppImage:arm64 --publish never
                 -c.linux.artifactName='MotionCuesApp-${version}-arm64.${ext}'
             cf_url: https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-arm64
             cf_name: cloudflared
@@ -64,7 +64,7 @@ jobs:
           - os: macos-latest
             arch: x64
             build: >-
-                npx electron-builder --mac --x64 --publish never
+                npx electron-builder --mac dmg:x64 zip:x64 --publish never
                 -c.mac.artifactName='MotionCuesApp-${version}-x64.${ext}'
             cf_url: https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-darwin-amd64.tgz
             cf_name: cloudflared
@@ -72,7 +72,7 @@ jobs:
           - os: macos-latest
             arch: arm64
             build: >-
-                npx electron-builder --mac --arm64 --publish never
+                npx electron-builder --mac dmg:arm64 zip:arm64 --publish never
                 -c.mac.artifactName='MotionCuesApp-${version}-arm64.${ext}'
             cf_url: https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-darwin-arm64.tgz
             cf_name: cloudflared
