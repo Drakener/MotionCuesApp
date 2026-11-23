@@ -35,8 +35,14 @@
 			{ "target": "nsis", "arch": ["x64", "arm64"] },
 			{ "target": "portable", "arch": ["x64", "arm64"] }
 		],
-		"icon": "ruta/a/tu/icono.ico",
-		"artifactName": "${productName}-Setup-${version}-${arch}.${ext}"
+		"icon": "icono.ico",
+		"artifactName": "${productName}-Setup-${version}-${arch}.${ext}",
+		"extraResources": [
+			{
+				"from": "bin/cloudflared.exe",
+				"to": "cloudflared.exe"
+			}
+		]
 	},
 	"nsis": {
 		"oneClick": false,

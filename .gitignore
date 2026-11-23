@@ -178,3 +178,6 @@ desktop.ini
 
 # Turbo Repo
 .turbo
+
+dist_tmp/
+dist/
