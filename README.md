@@ -1,4 +1,4 @@
-# 🌊 MotionCuesApp (AntiMareo)
+# 🌊 MotionCuesApp
 
 > 🌐 *Read this in other languages: [Español](./README_ES.md)*
 
