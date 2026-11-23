@@ -15,7 +15,8 @@
   },
   "dependencies": {
     "node-forge": "^1.4.0",
-    "qrcode": "^1.5.3"
+    "qrcode": "^1.5.3",
+    "selfsigned": "^5.5.0"
   },
   "devDependencies": {
     "electron": "^45.0.0",
@@ -33,45 +34,69 @@
       "target": [
         {
           "target": "nsis",
-          "arch": ["x64", "arm64"]
+          "arch": [
+            "x64",
+            "arm64"
+          ]
         },
         {
           "target": "portable",
-          "arch": ["x64", "arm64"]
+          "arch": [
+            "x64",
+            "arm64"
+          ]
         }
       ],
       "artifactName": "${productName}-${version}-${arch}.${ext}",
       "icon": "icon.ico",
       "extraResources": [
-        { "from": "bin/cloudflared.exe", "to": "cloudflared.exe" }
+        {
+          "from": "bin/cloudflared.exe",
+          "to": "cloudflared.exe"
+        }
       ]
     },
     "linux": {
       "target": [
         {
           "target": "AppImage",
-          "arch": ["x64", "arm64"]
+          "arch": [
+            "x64",
+            "arm64"
+          ]
         }
       ],
       "icon": "icon.png",
       "extraResources": [
-        { "from": "bin/cloudflared", "to": "cloudflared" }
+        {
+          "from": "bin/cloudflared",
+          "to": "cloudflared"
+        }
       ]
     },
     "mac": {
       "target": [
         {
           "target": "dmg",
-          "arch": ["x64", "arm64"]
+          "arch": [
+            "x64",
+            "arm64"
+          ]
         },
         {
           "target": "zip",
-          "arch": ["x64", "arm64"]
+          "arch": [
+            "x64",
+            "arm64"
+          ]
         }
       ],
       "icon": "icon.png",
       "extraResources": [
-        { "from": "bin/cloudflared", "to": "cloudflared" }
+        {
+          "from": "bin/cloudflared",
+          "to": "cloudflared"
+        }
       ]
     }
   }
