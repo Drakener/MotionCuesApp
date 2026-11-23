@@ -25,19 +25,14 @@
   "build": {
     "appId": "com.motioncuesapp.app",
     "productName": "MotionCuesApp",
-	"artifactName": "${productName}-${version}-${arch}.${ext}",
     "files": [
       "main.js",
       "MotionCuesApp_Offline.js",
       "MotionCuesApp.js"
     ],
     "win": {
-		"target": [
-			{ "target": "nsis", "arch": ["x64", "arm64"] },
-			{ "target": "portable", "arch": ["x64", "arm64"] }
-		],
+		"target": ["nsis", "portable"],
 		"icon": "icono.ico",
-		"artifactName": "${productName}-Setup-${version}-${arch}.${ext}",
 		"extraResources": [
 			{
 				"from": "bin/cloudflared.exe",
@@ -57,15 +52,7 @@
 		"artifactName": "${productName}-Portable-${version}-${arch}.${ext}"
 	},
     "linux": {
-      "target": [
-        {
-          "target": "AppImage",
-          "arch": [
-            "x64",
-            "arm64"
-          ]
-        }
-      ],
+      "target": ["AppImage"],
       "icon": "icon.png",
 	  "artifactName": "${productName}-${version}-${arch}.${ext}",
       "extraResources": [
@@ -76,22 +63,7 @@
       ]
     },
     "mac": {
-      "target": [
-        {
-          "target": "dmg",
-          "arch": [
-            "x64",
-            "arm64"
-          ]
-        },
-        {
-          "target": "zip",
-          "arch": [
-            "x64",
-            "arm64"
-          ]
-        }
-      ],
+      "target": ["dmg", "zip"],
       "icon": "icon.png",
 	  "artifactName": "${productName}-${version}-${arch}.${ext}",
       "extraResources": [
