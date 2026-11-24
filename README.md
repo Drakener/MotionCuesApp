@@ -63,6 +63,7 @@ This project was designed and developed by **Drakener**, with the assistance of 
 * **Cannot connect the phone in Offline Mode:** 
   1. Verify that both devices are on the exact same Wi-Fi network and AP isolation is disabled on your router.
   2. Ensure that **port 3000** is allowed through your Windows Firewall or security software.
+  3. A self-signed certificate is used, and when scanning the QR code from the phone, the 'Your connection is not private' warning will appear. You need to click on Advanced and then on 'Proceed to your_ip (unsafe site)'.
 
 ---
 
