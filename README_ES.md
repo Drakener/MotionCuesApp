@@ -19,7 +19,6 @@ A diferencia de otras alternativas en el mercado que obligan a contratar modelos
 - 🎯 **Modo Online y Offline:** Funciona tanto en red local como mediante túneles seguros para conectar tus dispositivos móviles.
 - 📱 **Control Móvil en Tiempo Real:** Utiliza los sensores de tu smartphone/tablet como referencia de movimiento.
 - 🔒 **Privacidad y Seguridad:** Generación de códigos PIN dinámicos y conexiones cifradas (`selfsigned` / `cloudflared`).
-- 💻 **Sin Suscripciones:** Aplicación libre para uso personal y educativo.
 - 🚀 **Basado en Electron:** Interfaz fluida, ligera y multiplataforma.
 
 ---
