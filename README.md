@@ -19,7 +19,6 @@ Unlike other alternatives on the market that enforce monthly subscription models
 - 🎯 **Online and Offline Modes:** Works on local networks as well as through secure tunnels to connect your mobile devices.
 - 📱 **Real-Time Mobile Control:** Uses your smartphone or tablet sensors as a motion reference.
 - 🔒 **Privacy and Security:** Dynamic PIN generation and encrypted connections (`selfsigned` / `cloudflared`).
-- 💻 **No Subscriptions:** Free for personal and educational use.
 - 🚀 **Built on Electron:** Lightweight, smooth, and cross-platform interface.
 
 ---
