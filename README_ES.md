@@ -64,7 +64,7 @@ Este proyecto ha sido diseñado y desarrollado por **Drakener**, contando con la
 * **No puedo conectar el móvil en Modo Offline:** 
   1. Comprueba que ambos dispositivos están en la misma red Wi-Fi (y que el router no tiene activada la "Aislamiento de AP / Guest mode").
   2. Revisa que el **puerto 3000** no esté bloqueado por tu Firewall de Windows o software de seguridad.
-  3. Se utiliza un certificado autofirmado, al escanear el QR desde el telefono, aparecera el aviso de "La conexión no es privada" hay que hacer clic en Avanzado y a continuacion en "Acceder a tu_ip (sitio no seguro)".
+  3. Se utiliza un certificado autofirmado, y al escanear el código QR desde el teléfono, aparecerá la advertencia 'Tu conexión no es privada'. Necesitas hacer clic en Avanzado y luego en 'Continuar a tu_ip (sitio no seguro)'.
 
 ---
 
