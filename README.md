@@ -2,7 +2,7 @@
 
 > 🌐 *Read this in other languages: [Español](./README_ES.md)*
 
-> **A subscription-free desktop application built with Electron to mitigate motion sickness through real-time mobile sensor synchronization and a floating screen overlay.**
+> **Desktop application in Electron to reduce motion sickness by synchronizing mobile sensors in real time with a floating overlay.**
 
 ---
 
