@@ -47,7 +47,7 @@ Unlike other alternatives on the market that enforce monthly subscription models
 
 ## ⌨️ Keyboard Shortcuts
 
-- **`Ctrl + Alt + Shift + Q`** *(Windows/Linux)* / **`Cmd + Alt + Shift + Q`** *(macOS)*: Quick and complete shutdown of the application (even if minimized or running in the background). You can also close it anytime from the taskbar.
+- **`Ctrl + Alt + Shift + Q`** *(Windows/Linux)* / **`Cmd + Option + Shift + Q`** *(macOS)*: Quick and complete shutdown of the application (even if minimized or running in the background). You can also close it anytime from the taskbar.
 
 ---
 
