@@ -48,7 +48,7 @@ A diferencia de otras alternativas en el mercado que obligan a contratar modelos
 
 ## ⌨️ Atajos de Teclado
 
-- **`Ctrl + Alt + Shift + Q`** *(en Windows/Linux)* / **`Cmd + Alt + Shift + Q`** *(en macOS)*: Cierre rápido y completo de la aplicación (incluso si está minimizada o ejecutándose en segundo plano). También puedes cerrarla desde la barra de tareas.
+- **`Ctrl + Alt + Shift + Q`** *(en Windows/Linux)* / **`Cmd + Option + Shift + Q`** *(en macOS)*: Cierre rápido y completo de la aplicación (incluso si está minimizada o ejecutándose en segundo plano). También puedes cerrarla desde la barra de tareas.
 
 ---
 
