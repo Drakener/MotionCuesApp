@@ -40,7 +40,7 @@ If macOS blocks the application the first time you try to open it (because it is
 
 | Start Panel | Mobile Sensor Control |
 | :---: | :---: |
-| <img src="./assets/panel-inicio.png" alt="MotionCuesApp Start Panel" width="320" /> | <img src="./assets/control-movil.jpg" alt="MotionCuesApp Mobile Control" width="260" /> |
+| <img src="./assets/panel-inicio.png" alt="MotionCuesApp Start Panel" width="320" /> | <img src="./assets/control-movil.png" alt="MotionCuesApp Mobile Control" width="260" /> |
 
 ### Floating Overlay & QR Pairing
 <p align="center">
