@@ -14,12 +14,38 @@ A diferencia de otras alternativas en el mercado que obligan a contratar modelos
 
 ---
 
-## âœ¨ CaracterÃ­sticas Principales
+## âœ?CaracterÃ­sticas Principales
 
 - ðŸŽ¯ **Modo Online y Offline:** Funciona tanto en red local como mediante tÃºneles seguros para conectar tus dispositivos mÃ³viles.
 - ðŸ“± **Control MÃ³vil en Tiempo Real:** Utiliza los sensores de tu smartphone/tablet como referencia de movimiento.
 - ðŸ”’ **Privacidad y Seguridad:** GeneraciÃ³n de cÃ³digos PIN dinÃ¡micos y conexiones cifradas (`selfsigned` / `cloudflared`).
 - ðŸš€ **Basado en Electron:** Interfaz fluida, ligera y multiplataforma.
+
+---
+
+## ?? Screenshots
+
+| Start Panel | Mobile Sensor Control |
+| :---: | :---: |
+| <img src="./assets/panel-inicio.png" alt="MotionCuesApp Start Panel" width="320" /> | <img src="./assets/control-movil.jpg" alt="MotionCuesApp Mobile Control" width="260" /> |
+
+### Floating Overlay & QR Pairing
+<p align="center">
+  <img src="./assets/modo-abierto.png" alt="MotionCuesApp Floating Overlay and QR" width="100%" />
+</p>
+
+---
+
+## ?? Instrucciones adicionales para macOS
+
+Si macOS bloquea la aplicaci¨®n la primera vez que intentas abrirla (al no estar firmada con un certificado de desarrollador de Apple de pago), sigue estos pasos:
+
+1. **Mover la aplicaci¨®n:** A?ade **MotionCuesApp** a la carpeta **Aplicaciones**.
+2. **Desbloquear desde Terminal:** Abre **Terminal**, pega el siguiente comando y pulsa **Intro**:
+
+   xattr -cr /Applications/MotionCuesApp.app
+   
+3. Abrir la aplicaci¨®n: ¨¢brela de manera normal desde Aplicaciones
 
 ---
 

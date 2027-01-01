@@ -23,6 +23,32 @@ Unlike other alternatives on the market that enforce monthly subscription models
 
 ---
 
+## 🍎 macOS Additional Instructions
+
+If macOS blocks the application the first time you try to open it (because it is not signed with a paid Apple Developer certificate), follow these steps:
+
+1. **Move the app:** Drag **MotionCuesApp** into your **Applications** folder.
+2. **Clear the quarantine flag:** Open **Terminal**, paste the following command, and press **Enter**:
+
+   xattr -cr /Applications/MotionCuesApp.app
+   
+3. Launch the app: Open MotionCuesApp normally from Applications or Spotlight.
+
+---
+
+## 📸 Screenshots
+
+| Start Panel | Mobile Sensor Control |
+| :---: | :---: |
+| <img src="./assets/panel-inicio.png" alt="MotionCuesApp Start Panel" width="320" /> | <img src="./assets/control-movil.jpg" alt="MotionCuesApp Mobile Control" width="260" /> |
+
+### Floating Overlay & QR Pairing
+<p align="center">
+  <img src="./assets/modo-abierto.png" alt="MotionCuesApp Floating Overlay and QR" width="100%" />
+</p>
+
+---
+
 ## 🚀 How to Use
 
 1. **Launch the Application:** Run **MotionCuesApp** on your computer. The main window will open displaying the connection mode and a 6-digit verification PIN.
